@@ -19,16 +19,6 @@ I build production AI systems: agentic workflows, retrieval pipelines and the AP
 
 ---
 
-### 🧠 Architecture I'm proud of
-
-**[CubiVue](https://embrace-it.com) — Server-Driven UI Platform**  
-SaaS platform where entire app experiences are defined in JSON Schema and driven by a Workflow DAG engine. 8+ years in production across multiple enterprise clients.
-
-**Cubilock — Enterprise EMM/MDM Platform**  
-Android Management API · Zero Touch · OEMConfig · Pub/Sub command layer. GDPR & NIS-2 compliant.
-
----
-
 ### 🛠 Tech stack
 
 ```
@@ -38,18 +28,6 @@ Data         │ PostgreSQL · pgvector · Redis · Vector DBs
 Cloud/DevOps │ Azure · AWS · GCP · Docker · GitHub Actions
 Mobile       │ Kotlin · Jetpack Compose · Flutter · React Native
 ```
-
----
-
-### 📦 Open Source
-
-| Project | Description |
-|---|---|
-| [flutter_logs](https://github.com/umair13adil/flutter_logs) | Production logging SDK — AES encryption, file rotation, zip export |
-| [mapbox_navigation](https://github.com/umair13adil/mapbox_navigation) | Flutter plugin wrapping Mapbox Navigation SDK |
-| [simple_beacons_flutter](https://github.com/umair13adil/simple_beacons_flutter) | iBeacon BLE ranging & monitoring Flutter plugin |
-| [RxLogger](https://github.com/umair13adil/RxLogger) | Android reactive logging library on RxJava |
-
 ---
 
 ### 📫 Let's connect
